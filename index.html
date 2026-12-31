@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>LeadXII — B2B Lead Generation</title>
-<meta name="description" content="LeadXII by Shehzad Hussain Shah. B2B lead generation, email marketing, and pipeline, explained in simple English.">
+<meta name="description" content="LeadXII by Shehzad Hussain Shah. B2B lead generation, email marketing, pipeline, and contact, explained in simple English.">
 <style>
 body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:#0c161e;color:#eef5f7;padding:48px 24px 64px;box-sizing:border-box;line-height:1.65}
 main{max-width:800px;margin:0 auto}
@@ -22,6 +22,16 @@ h3{margin:30px 0 6px;font-size:19px;color:#fff}
 p,li{color:#c3d3db}
 p{margin:0 0 14px}
 ul{margin:0 0 16px;padding-left:22px}
+.offer{background:#13a89d1a;border-left:3px solid #13a89d;padding:12px 16px;margin:0 0 20px}
+.offer strong{color:#5ed4c9}
+.social{display:flex;gap:18px;align-items:center;margin:18px 0}
+.social a{display:inline-flex;align-items:center;gap:8px;text-decoration:none;font-weight:600}
+.social svg{width:26px;height:26px;fill:#5ed4c9;flex:none}
+form{display:grid;gap:16px;max-width:560px;margin-top:20px}
+label{font-weight:600;color:#fff;display:grid;gap:6px}
+input,textarea{font:inherit;padding:12px 14px;border-radius:10px;border:1px solid #ffffff33;background:#ffffff0d;color:#fff}
+textarea{min-height:130px;resize:vertical}
+form button{background:#13a89d;border:0;color:#fff;padding:13px 22px;border-radius:999px;cursor:pointer;font:inherit;font-weight:700;justify-self:start}
 footer{margin-top:48px;border-top:1px solid #ffffff2a;padding-top:20px}
 </style>
 </head>
@@ -35,66 +45,119 @@ footer{margin-top:48px;border-top:1px solid #ffffff2a;padding-top:20px}
 <button type="button" role="tab" id="tab-owner" aria-controls="panel-owner" aria-selected="false">About Owner</button>
 <button type="button" role="tab" id="tab-email" aria-controls="panel-email" aria-selected="false">Email Marketing</button>
 <button type="button" role="tab" id="tab-pipeline" aria-controls="panel-pipeline" aria-selected="false">Pipeline</button>
+<button type="button" role="tab" id="tab-contact" aria-controls="panel-contact" aria-selected="false">Contact Us</button>
 </nav>
 <section class="panel active" role="tabpanel" id="panel-what" aria-labelledby="tab-what">
 <h2>What is B2B Lead Generation</h2>
-<p>B2B lead generation means finding companies that need a product or service, finding the right decision-maker in each company, and starting a real sales conversation with that person. A lead is a company or person that fits the target and can be contacted. A good lead is not just a name. It is the right company, the right person, and a correct, verified way to reach them.</p>
-<h3>Basic words, explained simply</h3>
-<p><strong>Lead:</strong> a possible customer. <strong>Prospect:</strong> a lead that looks like a strong fit. <strong>Decision-maker:</strong> the person who can say yes or no. <strong>Outreach:</strong> the first messages sent to start a conversation. <strong>Conversion:</strong> when a prospect takes the next step, such as replying or booking a meeting.</p>
-<h3>Money logic</h3>
-<p>Companies pay for lead generation because one new customer can be worth far more than the cost of finding that customer. Shehzad explains this clearly: the value is not the list itself, the value is the meetings, the pipeline, and the revenue that can come from the right conversations.</p>
-<h3>ICP — Ideal Customer Profile</h3>
-<p>The ICP describes the best-fit company: industry, company size, location, and the problems they have. The persona describes the best person inside that company: job title, responsibilities, and goals. A clear ICP means Shehzad targets only companies that can buy, instead of messaging everyone and wasting time.</p>
-<h3>Channels</h3>
-<p>The main channels are cold email, LinkedIn outreach, and inbound interest from a website or content. Outbound means Shehzad makes the first move and contacts the prospect. Inbound means the prospect comes first. The right channel depends on where the decision-maker is active and how they like to be contacted.</p>
-<h3>Process, step by step</h3>
-<ul><li>Define the ICP and persona.</li><li>Build a list of matching companies.</li><li>Find decision-makers and verify their contact details.</li><li>Write personal, relevant outreach.</li><li>Follow up politely and consistently.</li><li>Book meetings and deliver clean, CRM-ready data.</li></ul>
-<h3>Roles and tools</h3>
-<p>Roles cover research, list building, data verification, outreach, and meeting booking. Tools help find companies, verify emails, manage sequences, and keep data organized in a CRM. Clear roles and the right tools make the work repeatable, faster, and easy for a client to trust.</p>
-<h3>Common mistakes to avoid</h3>
-<p>Targeting everyone, using unverified data, sending generic messages, giving up after one email, and ignoring deliverability. Avoiding these mistakes saves time, money, and client trust.</p>
-<h3>Roadmap and glossary</h3>
-<p>The roadmap is a simple plan for what to learn and improve next, month by month. The glossary is a quick reference for every key term, so any word can be checked in seconds during work or a client call.</p>
-<p>Full guide PDF: <a href="https://github.com/shehzad-5145/b2b-lead-generation-guide/blob/main/b2b-lead-generation-complete-guide.pdf">https://github.com/shehzad-5145/b2b-lead-generation-guide/blob/main/b2b-lead-generation-complete-guide.pdf</a></p>
+<p>B2B lead generation means finding companies that need a product or service, finding the right decision-maker in each company, and starting a real sales conversation. A good lead is the right company, the right person, and a correct, verified way to reach them. This tab contains the full guide content, section by section, in simple English.</p>
+<p>Guide PDF: <a href="https://github.com/shehzad-5145/b2b-lead-generation-guide/blob/main/b2b-lead-generation-complete-guide.pdf">https://github.com/shehzad-5145/b2b-lead-generation-guide/blob/main/b2b-lead-generation-complete-guide.pdf</a></p>
 <p>Guide on GitHub: <a href="https://github.com/shehzad-5145/b2b-lead-generation-guide">https://github.com/shehzad-5145/b2b-lead-generation-guide</a></p>
+<h3>1. Basic words</h3>
+<p><strong>Lead:</strong> a possible customer. <strong>Prospect:</strong> a lead that looks like a strong fit. <strong>Decision-maker:</strong> the person who can say yes or no. <strong>Outreach:</strong> the first messages sent to start a conversation. <strong>Campaign:</strong> a planned set of outreach to a defined list. <strong>Conversion:</strong> when a prospect takes the next step, such as replying or booking a meeting. <strong>MQL and SQL:</strong> marketing-qualified and sales-qualified leads, meaning how ready a lead is for sales.</p>
+<p class="offer"><strong>What we can do:</strong> LeadXII explains every step in plain English and builds verified lead lists, cold email campaigns, and LinkedIn lead generation for you. Start with a free 15-lead sample.</p>
+<h3>2. Money logic</h3>
+<p>Companies pay for lead generation because one new customer can be worth far more than the cost of finding that customer. CAC is the cost to win one customer. LTV is the value that customer brings over time. When LTV is clearly higher than CAC, lead generation makes money. The value is not the list itself; it is the meetings, pipeline, and revenue from the right conversations.</p>
+<p class="offer"><strong>What we can do:</strong> LeadXII focuses on leads that can become revenue, with verified lists, cold email, and LinkedIn lead generation. Start with a free 15-lead sample and judge the quality yourself.</p>
+<h3>3. ICP, persona, and decision-maker</h3>
+<p>The ICP (Ideal Customer Profile) describes the best-fit company: industry, size, location, and problems. The persona describes the best person inside that company: title, responsibilities, and goals. Targeting a clear ICP means contacting only companies that can buy, instead of messaging everyone.</p>
+<p class="offer"><strong>What we can do:</strong> LeadXII defines your ICP with you, then builds a verified list of matching companies and decision-makers. Ask for a free 15-lead sample built to your ICP.</p>
+<h3>4. Channels</h3>
+<p>Outbound means you make the first move: cold email and LinkedIn outreach. Inbound means the prospect comes to you through a website or content. The right channel depends on where your decision-makers are active and how they like to be contacted. Using email and LinkedIn together usually gets more replies than one channel alone.</p>
+<p class="offer"><strong>What we can do:</strong> LeadXII runs cold email and LinkedIn lead generation together, supported by verified lists. Start with a free 15-lead sample.</p>
+<h3>5. Process</h3>
+<ul><li>Define the ICP and persona.</li><li>Build a list of matching companies.</li><li>Find decision-makers and verify contact details.</li><li>Write personal, relevant outreach.</li><li>Follow up politely and consistently.</li><li>Book meetings and deliver clean, CRM-ready data.</li></ul>
+<p class="offer"><strong>What we can do:</strong> LeadXII handles this full process for you, from verified lists to cold email, LinkedIn outreach, and booked meetings. Start with a free 15-lead sample.</p>
+<h3>6. Roles</h3>
+<p>Roles cover research, list building, data verification, outreach writing, campaign management, and meeting booking. Clear roles mean nothing is missed and quality stays high as volume grows.</p>
+<p class="offer"><strong>What we can do:</strong> LeadXII covers these roles as one service, so you get verified lists, cold email, and LinkedIn lead generation without hiring a team. Start with a free 15-lead sample.</p>
+<h3>7. Tools</h3>
+<p>Tools help find companies, verify emails, manage sequences, track replies, and keep data organized in a CRM. Tools support the process; they do not replace a clear ICP, clean data, and relevant messages.</p>
+<p class="offer"><strong>What we can do:</strong> LeadXII uses proven tools to deliver verified, CRM-ready lists and run cold email and LinkedIn campaigns. Start with a free 15-lead sample.</p>
+<h3>8. Metrics</h3>
+<p>Reply rate, positive reply rate, meetings booked, conversion rate, and pipeline value show whether outreach is working. Metrics are explained fully in the Pipeline tab.</p>
+<p class="offer"><strong>What we can do:</strong> LeadXII reports real numbers on every campaign and improves targeting and messages from the results. Start with a free 15-lead sample.</p>
+<h3>9. Deliverability</h3>
+<p>Deliverability means emails reach the inbox, not spam. SPF, DKIM, DMARC, warm-up, verified lists, and a separate sending domain protect your domain. This is explained fully in the Email Marketing tab.</p>
+<p class="offer"><strong>What we can do:</strong> LeadXII sets up deliverability correctly before sending cold email, and pairs it with verified lists and LinkedIn lead generation. Start with a free 15-lead sample.</p>
+<h3>10. Pricing</h3>
+<p>Fair pricing connects the fee to value created: verified data, meetings booked, and pipeline built. Clear pricing, explained in simple English, builds trust and long-term relationships.</p>
+<p class="offer"><strong>What we can do:</strong> LeadXII offers clear pricing for verified lists, cold email, and LinkedIn lead generation, starting with a free 15-lead sample so you see quality first.</p>
+<h3>11. Mistakes</h3>
+<p>Targeting everyone, using unverified data, sending generic messages, giving up after one email, and ignoring deliverability. Avoiding these mistakes saves time, money, and client trust.</p>
+<p class="offer"><strong>What we can do:</strong> LeadXII avoids these mistakes with verified lists, personal cold email, consistent follow-up, and LinkedIn lead generation. Start with a free 15-lead sample.</p>
+<h3>12. Roadmap</h3>
+<p>Start with one clear ICP, one verified list, and one campaign. Measure replies and meetings, improve the message, then scale to more segments and channels month by month.</p>
+<p class="offer"><strong>What we can do:</strong> LeadXII builds this roadmap with you and executes it step by step. Your first step can be a free 15-lead sample.</p>
+<h3>13. Glossary</h3>
+<p>ICP: ideal customer profile. Persona: target person type. CAC: cost to win a customer. LTV: lifetime value of a customer. SPF, DKIM, DMARC: email authentication records. Sequence: a planned set of follow-up emails. Pipeline: possible deals by stage. CRM: the system where leads and deals are managed.</p>
+<p class="offer"><strong>What we can do:</strong> LeadXII explains everything in plain English while delivering verified lists, cold email, and LinkedIn lead generation. Start with a free 15-lead sample.</p>
 </section>
 <section class="panel" role="tabpanel" id="panel-owner" aria-labelledby="tab-owner" hidden>
 <h2>About Owner</h2>
 <p><strong>Shehzad Hussain Shah</strong> is the owner of LeadXII, with 7+ years of experience in B2B lead generation.</p>
 <p>Shehzad helps companies find the right decision-makers, build verified prospect lists, run email outreach, and book sales meetings. His work is practical and clear: define the ideal customer, build clean data, write relevant messages, follow up, and report results with real numbers.</p>
-<p>Clients value a simple process, honest communication, and data they can use straight away in their CRM. Every campaign is explained in plain English, so the client always knows what was done, what worked, and what comes next.</p>
-<h3>Contact</h3>
+<p class="offer"><strong>What we can do:</strong> Work directly with Shehzad for verified lists, cold email, and LinkedIn lead generation. Start with a free 15-lead sample.</p>
+<h3>Contact and social profiles</h3>
 <p>Email: <a href="mailto:shehzad@leadxii.nl0.net">shehzad@leadxii.nl0.net</a></p>
 <p>WhatsApp: <a href="https://wa.me/923083554265">+92 308 3554265</a></p>
+<div class="social">
+<a href="https://www.linkedin.com/in/shehzad-shah-6083a7423/" aria-label="LinkedIn profile of Shehzad Hussain Shah"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.55V9h3.57v11.45z"/></svg>LinkedIn</a>
+<a href="https://www.facebook.com/" aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 12.06C22 6.5 17.52 2 12 2S2 6.5 2 12.06c0 5.02 3.66 9.18 8.44 9.94v-7.03H7.9v-2.9h2.54V9.85c0-2.52 1.5-3.91 3.78-3.91 1.09 0 2.24.2 2.24.2v2.47h-1.26c-1.24 0-1.63.78-1.63 1.57v1.88h2.78l-.45 2.9h-2.33V22c4.78-.76 8.44-4.92 8.44-9.94z"/></svg>Facebook</a>
+</div>
 </section>
 <section class="panel" role="tabpanel" id="panel-email" aria-labelledby="tab-email" hidden>
 <h2>Email Marketing</h2>
 <p>Email marketing for B2B means sending relevant, personal emails to decision-makers to start sales conversations and book meetings. It works when the list is right, the message is clear, and the email reaches the inbox.</p>
+<p class="offer"><strong>What we can do:</strong> LeadXII runs complete cold email campaigns for you, with verified lists and LinkedIn lead generation alongside. Start with a free 15-lead sample.</p>
 <h3>Cold email</h3>
-<p>A cold email is a first email to a prospect who has not contacted you before. It should be short, personal, and focused on the prospect's problem, not on selling hard. One clear call to action, such as a short call, works better than a long pitch.</p>
+<p>A cold email is a first email to a prospect who has not contacted you before. It should be short, personal, and focused on the prospect's problem, with one clear call to action such as a short call.</p>
+<p class="offer"><strong>What we can do:</strong> LeadXII writes and sends personal cold email to verified decision-makers, plus LinkedIn lead generation. Start with a free 15-lead sample.</p>
 <h3>Deliverability: SPF, DKIM, and DMARC</h3>
-<p>Deliverability means your emails land in the inbox, not spam. Three DNS records protect your domain and prove your emails are real:</p>
-<ul><li><strong>SPF</strong> lists which servers are allowed to send email for your domain.</li><li><strong>DKIM</strong> adds a digital signature so receivers can check the email was not changed.</li><li><strong>DMARC</strong> tells receivers what to do if SPF or DKIM checks fail, and reports problems back to you.</li></ul>
-<p>Warm-up, verified lists, low bounce rates, and a separate sending domain also protect deliverability and the main company domain.</p>
+<ul><li><strong>SPF</strong> lists which servers may send email for your domain.</li><li><strong>DKIM</strong> adds a digital signature so receivers can check the email was not changed.</li><li><strong>DMARC</strong> tells receivers what to do if SPF or DKIM checks fail, and reports problems back to you.</li></ul>
+<p>Warm-up, verified lists, low bounce rates, and a separate sending domain also protect deliverability and your main domain.</p>
+<p class="offer"><strong>What we can do:</strong> LeadXII sets up SPF, DKIM, and DMARC, warms up domains, and sends only to verified lists. Start with a free 15-lead sample.</p>
 <h3>Sequence</h3>
-<p>A sequence is a planned set of emails sent over days or weeks. Each email has one job: introduce the problem, add proof, answer an objection, or ask for a meeting. A good sequence is helpful and respectful, never pushy.</p>
+<p>A sequence is a planned set of emails sent over days or weeks. Each email has one job: introduce the problem, add proof, answer an objection, or ask for a meeting.</p>
+<p class="offer"><strong>What we can do:</strong> LeadXII builds full email sequences and LinkedIn follow-up for your offer. Start with a free 15-lead sample.</p>
 <h3>Follow-up</h3>
-<p>Most replies come after follow-ups, not the first email. Busy decision-makers miss messages, so polite follow-ups at the right time bring the conversation back. Shehzad follows up consistently, tracks every reply, and stops as soon as a prospect says no.</p>
+<p>Most replies come after follow-ups, not the first email. Polite, consistent follow-up brings the conversation back, and outreach stops as soon as a prospect says no.</p>
+<p class="offer"><strong>What we can do:</strong> LeadXII manages every follow-up and reply for you across cold email and LinkedIn. Start with a free 15-lead sample.</p>
 </section>
 <section class="panel" role="tabpanel" id="panel-pipeline" aria-labelledby="tab-pipeline" hidden>
 <h2>Pipeline</h2>
-<p>A pipeline is the list of possible deals and the stage each deal is in. It shows how much revenue could come in, where deals are stuck, and what action is needed next. A healthy pipeline is the goal of all lead generation work.</p>
-<h3>Pipeline stages, explained simply</h3>
-<ul><li><strong>New lead:</strong> a matching company and decision-maker, not contacted yet.</li><li><strong>Contacted:</strong> outreach has been sent.</li><li><strong>Replied:</strong> the prospect answered and showed interest or asked a question.</li><li><strong>Meeting booked:</strong> a call is scheduled with the decision-maker.</li><li><strong>Qualified:</strong> the prospect has the need, budget, and authority to buy.</li><li><strong>Proposal:</strong> pricing and terms have been shared.</li><li><strong>Closed won:</strong> the deal is signed and revenue is secured.</li><li><strong>Closed lost:</strong> the deal did not move forward, with the reason recorded for learning.</li></ul>
-<h3>Metrics that matter</h3>
-<ul><li><strong>Reply rate:</strong> replies divided by emails sent. Shows if the message and targeting are right.</li><li><strong>Positive reply rate:</strong> interested replies only. Shows real demand.</li><li><strong>Meetings booked:</strong> the clearest proof that outreach is working.</li><li><strong>Conversion rate:</strong> how many leads move from one stage to the next.</li><li><strong>Pipeline value:</strong> the total possible revenue in open deals.</li><li><strong>CAC and LTV:</strong> cost to win a customer compared with the value that customer brings over time. LTV should be clearly higher than CAC.</li></ul>
+<p>A pipeline is the list of possible deals and the stage each deal is in. It shows how much revenue could come in, where deals are stuck, and what action is needed next.</p>
+<p class="offer"><strong>What we can do:</strong> LeadXII fills your pipeline with verified leads, cold email, and LinkedIn lead generation. Start with a free 15-lead sample.</p>
+<h3>Pipeline stages</h3>
+<ul><li><strong>New lead:</strong> matching company and decision-maker, not contacted yet.</li><li><strong>Contacted:</strong> outreach has been sent.</li><li><strong>Replied:</strong> the prospect answered.</li><li><strong>Meeting booked:</strong> a call is scheduled.</li><li><strong>Qualified:</strong> need, budget, and authority are confirmed.</li><li><strong>Proposal:</strong> pricing and terms shared.</li><li><strong>Closed won:</strong> deal signed, revenue secured.</li><li><strong>Closed lost:</strong> deal ended, reason recorded for learning.</li></ul>
+<p class="offer"><strong>What we can do:</strong> LeadXII moves prospects through the early stages for you, from verified list to booked meeting. Start with a free 15-lead sample.</p>
+<h3>Metrics</h3>
+<ul><li><strong>Reply rate:</strong> replies divided by emails sent.</li><li><strong>Positive reply rate:</strong> interested replies only.</li><li><strong>Meetings booked:</strong> the clearest proof outreach works.</li><li><strong>Conversion rate:</strong> how many leads move to the next stage.</li><li><strong>Pipeline value:</strong> total possible revenue in open deals.</li><li><strong>CAC and LTV:</strong> cost to win a customer versus the value that customer brings over time.</li></ul>
+<p class="offer"><strong>What we can do:</strong> LeadXII tracks and reports these metrics on every campaign and improves from the numbers. Start with a free 15-lead sample.</p>
 <h3>Pricing logic</h3>
-<p>Fair pricing connects the fee to the value created: verified data, meetings booked, and pipeline built. Clear pricing, explained in simple English, builds trust and long-term client relationships.</p>
+<p>Fair pricing connects the fee to value created: verified data, meetings booked, and pipeline built, explained in simple English.</p>
+<p class="offer"><strong>What we can do:</strong> LeadXII offers clear pricing for verified lists, cold email, and LinkedIn lead generation, starting with a free 15-lead sample.</p>
+</section>
+<section class="panel" role="tabpanel" id="panel-contact" aria-labelledby="tab-contact" hidden>
+<h2>Contact Us</h2>
+<p>Tell us about your task and we will reply with next steps. Submitting this form opens your email app with the message addressed to shehzad@leadxii.nl0.net.</p>
+<p class="offer"><strong>What we can do:</strong> Verified lead lists, cold email campaigns, and LinkedIn lead generation, starting with a free 15-lead sample. Send the form and mention the free sample.</p>
+<p>Email: <a href="mailto:shehzad@leadxii.nl0.net">shehzad@leadxii.nl0.net</a></p>
+<p>WhatsApp: <a href="https://wa.me/923083554265">+92 308 3554265</a></p>
+<div class="social">
+<a href="https://www.linkedin.com/in/shehzad-shah-6083a7423/" aria-label="LinkedIn profile of Shehzad Hussain Shah"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.55V9h3.57v11.45z"/></svg>LinkedIn</a>
+<a href="https://www.facebook.com/" aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 12.06C22 6.5 17.52 2 12 2S2 6.5 2 12.06c0 5.02 3.66 9.18 8.44 9.94v-7.03H7.9v-2.9h2.54V9.85c0-2.52 1.5-3.91 3.78-3.91 1.09 0 2.24.2 2.24.2v2.47h-1.26c-1.24 0-1.63.78-1.63 1.57v1.88h2.78l-.45 2.9h-2.33V22c4.78-.76 8.44-4.92 8.44-9.94z"/></svg>Facebook</a>
+</div>
+<form id="contact-form" action="mailto:shehzad@leadxii.nl0.net" method="post" enctype="text/plain">
+<label>Name <input type="text" name="Name" id="field-name" autocomplete="name" required></label>
+<label>Email <input type="email" name="Email" id="field-email" autocomplete="email" required></label>
+<label>Location <input type="text" name="Location" id="field-location" autocomplete="address-level2"></label>
+<label>Company <input type="text" name="Company" id="field-company" autocomplete="organization"></label>
+<label>Task <textarea name="Task" id="field-task" required placeholder="Describe your task, target market, and what you need."></textarea></label>
+<button type="submit">Send via email</button>
+</form>
 </section>
 <footer>
 <p>LeadXII — Shehzad Hussain Shah</p>
-<p>Email: <a href="mailto:shehzad@leadxii.nl0.net">shehzad@leadxii.nl0.net</a> · WhatsApp: <a href="https://wa.me/923083554265">+92 308 3554265</a></p>
-<p>Guide PDF: <a href="https://github.com/shehzad-5145/b2b-lead-generation-guide/blob/main/b2b-lead-generation-complete-guide.pdf">https://github.com/shehzad-5145/b2b-lead-generation-guide/blob/main/b2b-lead-generation-complete-guide.pdf</a></p>
 </footer>
 </main>
 <script>
@@ -103,6 +166,13 @@ tabs.forEach(function(tab){tab.addEventListener('click',function(){
 tabs.forEach(function(t){t.setAttribute('aria-selected','false');var p=document.getElementById(t.getAttribute('aria-controls'));p.classList.remove('active');p.hidden=true;});
 tab.setAttribute('aria-selected','true');var panel=document.getElementById(tab.getAttribute('aria-controls'));panel.classList.add('active');panel.hidden=false;
 });});
+document.getElementById('contact-form').addEventListener('submit',function(e){
+e.preventDefault();
+var v=function(id){return document.getElementById(id).value.trim();};
+var subject='LeadXII enquiry from '+v('field-name');
+var body='Name: '+v('field-name')+'\nEmail: '+v('field-email')+'\nLocation: '+v('field-location')+'\nCompany: '+v('field-company')+'\nTask: '+v('field-task');
+window.location.href='mailto:shehzad@leadxii.nl0.net?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body);
+});
 </script>
 </body>
 </html>
