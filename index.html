@@ -139,7 +139,7 @@ footer{margin-top:48px;border-top:1px solid #ffffff2a;padding-top:20px}
 </section>
 <section class="panel" role="tabpanel" id="panel-contact" aria-labelledby="tab-contact" hidden>
 <h2>Contact Us</h2>
-<p>Tell us about your task and we will reply with next steps. Submitting this form opens your email app with the message addressed to shehzad@leadxii.nl0.net.</p>
+<p>Tell us about your task and we will reply with next steps. Submit the form and your message will be emailed to shehzad@leadxii.nl0.net.</p>
 <p class="offer"><strong>What we can do:</strong> Verified lead lists, cold email campaigns, and LinkedIn lead generation, starting with a free 15-lead sample. Send the form and mention the free sample.</p>
 <p>Email: <a href="mailto:shehzad@leadxii.nl0.net">shehzad@leadxii.nl0.net</a></p>
 <p>WhatsApp: <a href="https://wa.me/923083554265">+92 308 3554265</a></p>
@@ -147,13 +147,13 @@ footer{margin-top:48px;border-top:1px solid #ffffff2a;padding-top:20px}
 <a href="https://www.linkedin.com/in/shehzad-shah-6083a7423/" aria-label="LinkedIn profile of Shehzad Hussain Shah"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.55V9h3.57v11.45z"/></svg>LinkedIn</a>
 <a href="https://www.facebook.com/" aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 12.06C22 6.5 17.52 2 12 2S2 6.5 2 12.06c0 5.02 3.66 9.18 8.44 9.94v-7.03H7.9v-2.9h2.54V9.85c0-2.52 1.5-3.91 3.78-3.91 1.09 0 2.24.2 2.24.2v2.47h-1.26c-1.24 0-1.63.78-1.63 1.57v1.88h2.78l-.45 2.9h-2.33V22c4.78-.76 8.44-4.92 8.44-9.94z"/></svg>Facebook</a>
 </div>
-<form id="contact-form" action="mailto:shehzad@leadxii.nl0.net" method="post" enctype="text/plain">
+<form id="contact-form" action="https://formsubmit.co/shehzad@leadxii.nl0.net" method="POST"><input type="hidden" name="_subject" value="LeadXII Contact Form"><input type="hidden" name="_template" value="table">
 <label>Name <input type="text" name="Name" id="field-name" autocomplete="name" required></label>
 <label>Email <input type="email" name="Email" id="field-email" autocomplete="email" required></label>
 <label>Location <input type="text" name="Location" id="field-location" autocomplete="address-level2"></label>
 <label>Company <input type="text" name="Company" id="field-company" autocomplete="organization"></label>
 <label>Task <textarea name="Task" id="field-task" required placeholder="Describe your task, target market, and what you need."></textarea></label>
-<button type="submit">Send via email</button>
+<button type="submit">Send message</button>
 </form>
 </section>
 <footer>
@@ -167,11 +167,11 @@ tabs.forEach(function(t){t.setAttribute('aria-selected','false');var p=document.
 tab.setAttribute('aria-selected','true');var panel=document.getElementById(tab.getAttribute('aria-controls'));panel.classList.add('active');panel.hidden=false;
 });});
 document.getElementById('contact-form').addEventListener('submit',function(e){
-e.preventDefault();
+/* FormSubmit POST */
 var v=function(id){return document.getElementById(id).value.trim();};
 var subject='LeadXII enquiry from '+v('field-name');
 var body='Name: '+v('field-name')+'\nEmail: '+v('field-email')+'\nLocation: '+v('field-location')+'\nCompany: '+v('field-company')+'\nTask: '+v('field-task');
-window.location.href='mailto:shehzad@leadxii.nl0.net?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body);
+/* sent by FormSubmit */
 });
 </script>
 </body>
